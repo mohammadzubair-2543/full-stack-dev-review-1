@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Event Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+      <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">HOME</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+            <li class="nav-item">
+              <a class="nav-link active" href="events.html">Events</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                About
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Academics</a></li>
+                <li><a class="dropdown-item" href="#">Admissions</a></li>
+                <li><a class="dropdown-item" href="#">Contact Us</a></li>
+              </ul>
+            </li>
+
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="container d-flex justify-content-center align-items-center" style="min-height: 75vh; padding-top: 80px;">
+    <div class="row w-100 justify-content-center" style="gap: 40px;">
+
+      <!-- Student Card -->
+      <div class="col-md-5 portal-card p-5 d-flex flex-column justify-content-center align-items-center">
+        <div class="portal-icon">🎓</div>
+        <h2 class="card-title">Student Portal</h2>
+        <p class="card-text">Explore and register for upcoming campus events, technical programs, hackathons, and
+          interactive workshops.</p>
+        <a href="events.html" class="portal-btn mt-2">Explore Events</a>
+      </div>
+
+      <!-- Admin Card -->
+      <div class="col-md-5 portal-card p-5 d-flex flex-column justify-content-center align-items-center">
+        <div class="portal-icon">🛡️</div>
+        <h2 class="card-title">Admin Portal</h2>
+        <p class="card-text">Securely manage campus events, monitor student registrations, and access the centralized
+          administrative dashboard.</p>
+        <a href="admin_login.php" class="portal-btn portal-btn-admin mt-2">Admin Login</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Campus Event Portal | Developed by Zubair</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

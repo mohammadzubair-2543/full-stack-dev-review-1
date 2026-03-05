@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background:
+        linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)),
+        url('image.jpg') center/cover no-repeat fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form Container */
+.form-container {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 130px;
+    padding: 15px 10px;
+    border-radius: 20px;
+    background: rgba(234, 224, 224, 0.18);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.35);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 10px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #222;
+}
+
+/* Inputs & Select */
+input,
+select {
+    width: 100%;
+    padding:10px 15px;   /* Increased height */
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 1rem;      /* Slightly bigger text */
+    background: #ffffff;
+    transition: all 0.3s ease;
+}
+
+/* Remove browser red styling */
+input:invalid,
+select:invalid {
+    box-shadow: none;
+}
+
+/* Focus Effect */
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 0 4px rgba(76,175,80,0.15);
+}
+
+/* Error State (only border, no red background) */
+input.error,
+select.error {
+    border: 2px solid #f3eeee;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(241, 237, 237, 0.15);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 12px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(135deg, #4CAF50, #43a047);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(76,175,80,0.4);
+}
+
+/* View Link */
+.view-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 500;
+    color: #1e88e5;
+    text-decoration: none;
+}
+
+.view-link:hover {
+    text-decoration: underline;
+}
+
+/* Required Star */
+.required {
+    color: #ece7e7;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .form-container {
+        padding: 28px 22px;
+    }
+}
+
+
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.home, .events, .form, .success {
+    padding: 40px;
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+/* ===============================
+   Blended Glass Navbar
+================================= */
+
+.custom-navbar {
+background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter:none;
+    padding: 30px 20px;
+    border: none;
+    box-shadow: none;
+}
+
+/* Brand */
+.custom-navbar .navbar-brand {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+.custom-navbar .navbar-brand:hover {
+    color: #f5d7b2; /* soft warm beige */
+}
+
+/* Nav Links */
+.custom-navbar .nav-link {
+    color: #f1eae3;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #ffd8a8; /* warm hover */
+}
+
+/* Active Link */
+.custom-navbar .nav-link.active {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Register Button */
+.register-btn {
+    background-color: rgba(255, 183, 77, 0.9); /* warm amber */
+    color: #2d2d2d !important;
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.register-btn:hover {
+    background-color: #ffb347;
+}
+
+/* Dropdown Menu */
+.custom-navbar .dropdown-menu {
+    background: rgba(255, 248, 240, 0.95);
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.custom-navbar .dropdown-item:hover {
+    background-color: #f3e5d8;
+}
+
+
+
+
+
